@@ -1,5 +1,3 @@
-# Cases
-
 The following sections describe different use-cases of AeroMDAO.
 
 ## Airfoil Parametrization
