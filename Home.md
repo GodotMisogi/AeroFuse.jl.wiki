@@ -1,3 +1,5 @@
+# AeroMDAO
+
 AeroMDAO is meant to be a toolbox for aircraft design analyses. It currently provides convenient methods for developing studies in aerodynamics and structures, with aims to develop implementations in other relevant fields such as propulsion and flight dynamics.
 
 ![](https://godot-bloggy.xyz/post/diagrams/AerostructAircraft.svg)
